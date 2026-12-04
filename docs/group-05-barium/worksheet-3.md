@@ -34,7 +34,7 @@ Your diagram should include:
 | Relationship | Explanation |
 |---|---|
 |User --> Student (Inheritance)  |Student, which is a child class of User, inherits common account information and functions from it.   |
-|User --> Teacher (Inheritance)  |Teacher, which is a child class of User, inherits common account   |
+|User --> Teacher (Inheritance)  |Teacher, which is a child class of User, inherits common account information and functions while adding teacher specific responsibilities.   |
 |Teacher --> AcademicTask (Association, 1 to 0..*) | A Teacher creates, posts, and updates zero or more AcademicTask records (assessmentList) with details like subject, due date, and importance. |
 |Student --> AcademicTask (Association, 1 to 0..*)| A Student views, tracks, and updates the completionStatus of zero or more AcademicTask items in their taskList. |
 |PriorityManager --> AcademicTask (Association, 1 to 0..*)| PriorityManager reads AcademicTask details (dueDate, importance, completionStatus) to compute daysRemaining, urgencyLevel, and priorityLevel and flag overdue work. |
