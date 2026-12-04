@@ -42,4 +42,4 @@ Your diagram should include:
 
 #### C. Overall Design Explanation
 
-Explain briefly how your classes work together in your proposed system.
+The system, CRAM-NET, allows students to manage their academic requirements in one platform. Teachers are able to create and manage academic tasks. On the other hands, students are able to view, track, and complete them. The PriorityManager automatically organizes tasks based on the tasks deadlines and importance, helping students prevent missing deadlines and prioritize their most urgent requirements.
