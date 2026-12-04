@@ -33,8 +33,8 @@ Your diagram should include:
 
 | Relationship | Explanation |
 |---|---|
-|  |  |
-|  |  |
+|User --> Student (Inheritance)  |Student, which is a child class of User, inherits common account information and functions from it.   |
+|User --> Teacher (Inheritance)  |Teacher, which is a child class of User, inherits common account   |
 |  |  |
 
 #### C. Overall Design Explanation
