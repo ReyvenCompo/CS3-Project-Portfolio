@@ -23,7 +23,7 @@ Your diagram should include:
 
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
-|  |  |  |
+| A general user account in CRAM-NET (userID, name, username, password) with basic login, logout, and profile actions. |  |  |
 |  |  |  |
 |  |  |  |
 
