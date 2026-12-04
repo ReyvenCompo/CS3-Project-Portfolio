@@ -35,10 +35,10 @@ Your diagram should include:
 |---|---|
 |User --> Student (Inheritance)  |Student, which is a child class of User, inherits common account information and functions from it.   |
 |User --> Teacher (Inheritance)  |Teacher, which is a child class of User, inherits common account   |
-|Teacher — AcademicTask (Association, 1 to 0..*) | A Teacher creates, posts, and updates zero or more AcademicTask records (assessmentList) with details like subject, due date, and importance. |
-|Student — AcademicTask (Association, 1 to 0..*) | A Student views, tracks, and updates the completionStatus of zero or more AcademicTask items in their taskList. |
-|PriorityManager — AcademicTask (Association, 1 to 0..*)| PriorityManager reads AcademicTask details (dueDate, importance, completionStatus) to compute daysRemaining, urgencyLevel, and priorityLevel and flag overdue work. |
-|Student — PriorityManager (Association, 1 to 1)| A Student interacts with PriorityManager to access their prioritizedTaskList and check upcoming, urgent, completed, and overdue tasks. |
+|Teacher --> AcademicTask (Association, 1 to 0..*) | A Teacher creates, posts, and updates zero or more AcademicTask records (assessmentList) with details like subject, due date, and importance. |
+|Student --> AcademicTask (Association, 1 to 0..*)| A Student views, tracks, and updates the completionStatus of zero or more AcademicTask items in their taskList. |
+|PriorityManager --> AcademicTask (Association, 1 to 0..*)| PriorityManager reads AcademicTask details (dueDate, importance, completionStatus) to compute daysRemaining, urgencyLevel, and priorityLevel and flag overdue work. |
+|Student --> PriorityManager (Association, 1 to 1)| A Student interacts with PriorityManager to access their prioritizedTaskList and check upcoming, urgent, completed, and overdue tasks. |
 
 #### C. Overall Design Explanation
 
